@@ -1,16 +1,35 @@
-# task_manager
+# Task Manager App
 
-A new Flutter project.
+## Overview
+Task Manager is a Flutter mobile app that helps users organize and track their daily tasks with Firebase integration for real-time data storage.  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
+- **User Authentication:** Sign up and log in with email and password using Firebase Authentication.  
+- **Task Management:**  
+  - Add new tasks  
+  - Edit existing tasks  
+  - View task details  
+  - Mark tasks as complete
+  - Add tags onto tasks and filter task list by these tags
+- **Persistent Storage:** All tasks are stored securely in Firebase Firestore.  
+- **Profile Screen:** Users can view their basic profile information.  
+- **Navigation:** Bottom navigation bar allows switching between main sections of the app.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Screens
+1. **Authentication:** Login / Signup  
+2. **Task List:** View all tasks in a clean, organized list  
+3. **Task Form:** Add or edit a task  
+4. **Task Detail:** View individual task information  
+5. **Profile:** View user profile details  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## Technologies Used
+- Flutter  
+- Dart  
+- Firebase Authentication  
+- Firebase Firestore
