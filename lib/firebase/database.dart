@@ -33,7 +33,7 @@ class Database {
       description: data['description'] ?? '',
       dueDate: data['dueDate'] != null
           ? (data['dueDate'] as Timestamp).toDate()
-          : DateTime.now(),
+          : null,
       tags: data['tags'] != null ? List<String>.from(data['tags']) : [],
     );
   }
